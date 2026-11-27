@@ -1,0 +1,6 @@
+[Unit]
+Description=Low-battery notification check
+
+[Service]
+Type=oneshot
+ExecStart=%h/.config/i3/scripts/battery-notify.sh

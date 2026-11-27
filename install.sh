@@ -68,6 +68,9 @@ while IFS=$'\t' read -r src dst; do
 done <<EOF
 config/alacritty/alacritty.toml	$config_root/alacritty/alacritty.toml
 config/dunst/dunstrc	$config_root/dunst/dunstrc
+config/i3/scripts	$config_root/i3/scripts
+config/systemd/user/battery-notify.service	$config_root/systemd/user/battery-notify.service
+config/systemd/user/battery-notify.timer	$config_root/systemd/user/battery-notify.timer
 config/gtk-3.0/settings.ini	$config_root/gtk-3.0/settings.ini
 config/i3/config	$config_root/i3/config
 config/i3status/config	$config_root/i3status/config

@@ -9,6 +9,7 @@ order += "memory"
 order += "wireless _first_"
 order += "ethernet _first_"
 order += "battery 0"
+order += "read_file HEALTH"
 order += "tztime local"
 
 disk "/" {
@@ -37,8 +38,13 @@ ethernet _first_ {
 battery 0 {
 	format = "Bat: %status %percentage %remaining"
 	path = "/sys/class/power_supply/BAT0/uevent"
-	low_threshold = 15
-	last_full_capacity = false
+	low_threshold = 20
+	last_full_capacity = true
+}
+
+read_file HEALTH {
+	path = "/home/temesgen/.local/share/battery-health/health.txt"
+	format = "%content"
 }
 
 tztime local {
